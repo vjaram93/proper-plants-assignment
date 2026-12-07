@@ -1,0 +1,33 @@
+.plants ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr));
+  gap: 1ch;
+}
+
+.plant {
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 1rem;
+  display: grid;
+  gap: 1ch;
+  text-align: center;
+  background-color: rgb(237, 229, 217);
+}
+
+.plant figure {
+  font-size: 5rem;
+  text-align: center;
+}
+
+.addButton {
+  background-color: rgb(145, 181, 161);
+  border: solid rgb(145, 181, 161);
+  border-radius: 15px;
+}
+
+.addButton:hover {
+  background-color: rgb(167, 222, 218);
+  border: solid rgb(167, 222, 218);
+  font-style: italic;
+  border-radius: 15px;
+}
