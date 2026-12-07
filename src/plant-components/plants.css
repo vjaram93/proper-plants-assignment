@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 .plants ul {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr));
@@ -20,12 +24,14 @@
 }
 
 .addButton {
+  width: 100%;
   background-color: rgb(145, 181, 161);
   border: solid rgb(145, 181, 161);
   border-radius: 15px;
 }
 
 .addButton:hover {
+  width: 100%;
   background-color: rgb(167, 222, 218);
   border: solid rgb(167, 222, 218);
   font-style: italic;

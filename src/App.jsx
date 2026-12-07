@@ -37,7 +37,7 @@ export default function App() {
   return (
     <>
       <h1>Proper Plants</h1>
-      <section>
+      <section className="display">
         <PlantDisplay plants={PLANTS} addToCart={addToCart} />
         <Cart
           cart={cart}

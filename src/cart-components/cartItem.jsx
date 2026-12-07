@@ -2,7 +2,7 @@ import CartItemQuantity from "./cartItemQuantity";
 
 export default function CartItem({ item, removeFromCart, addToCart }) {
   return (
-    <li>
+    <li className="cart-item">
       <div>
         {item.image} {item.name}
       </div>

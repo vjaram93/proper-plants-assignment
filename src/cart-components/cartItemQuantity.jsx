@@ -1,9 +1,13 @@
 export default function CartItemQuantity({ item, removeFromCart, addToCart }) {
   return (
-    <section>
-      <button onClick={() => removeFromCart(item)}>-</button>
+    <section className="cart-item-quantity">
+      <button className="cartButton" onClick={() => removeFromCart(item)}>
+        -
+      </button>
       <span>{item.quantity}</span>
-      <button onClick={() => addToCart(item)}>+</button>
+      <button className="cartButton" onClick={() => addToCart(item)}>
+        +
+      </button>
     </section>
   );
 }
