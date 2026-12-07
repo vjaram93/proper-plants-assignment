@@ -10,6 +10,8 @@ html {
 
 body {
   padding: 1rem;
+  background-image: url(wallpaper.png);
+  background-repeat: repeat;
 }
 
 .display {
