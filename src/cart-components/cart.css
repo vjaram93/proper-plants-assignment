@@ -1,0 +1,29 @@
+.cart-item {
+  padding: 0.25rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.cart-item-quantity {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.cart-item-quantity span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cartButton {
+  background-color: rgb(145, 181, 161);
+  border: solid rgb(145, 181, 161);
+  border-radius: 15px;
+}
+
+.cartButton:hover {
+  background-color: rgb(167, 222, 218);
+  border: solid rgb(167, 222, 218);
+  font-style: italic;
+  border-radius: 15px;
+}
